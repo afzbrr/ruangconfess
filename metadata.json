@@ -1,0 +1,6 @@
+{
+  "name": "RUANG CONFESS",
+  "description": "Bot Telegram Confess dengan python-telegram-bot, Pyrogram Userbot, filter kata kasar Bahasa Indonesia, dan SQLite lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
